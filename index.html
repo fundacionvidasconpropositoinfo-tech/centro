@@ -90,6 +90,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <nav id="nav" class="hidden md:flex items-center gap-5 text-sm">
         <a href="#servicios" class="py-2 hover:text-sky-700">Servicios</a>
         <a href="#equipo" class="py-2 hover:text-sky-700">Equipo</a>
+        <a href="#instalaciones" class="py-2 hover:text-sky-700">Instalaciones</a>
+        <a href="#eventos" class="py-2 hover:text-sky-700">Eventos</a>
         <a href="#faq" class="py-2 hover:text-sky-700">Preguntas</a>
         <a href="#contacto" class="py-2 hover:text-sky-700">Contacto</a>
         <a href="#contacto" class="hidden md:inline-flex px-3 py-2 rounded-xl bg-sky-600 text-white hover:bg-sky-700 shadow-smooth">Orientación gratis</a>
@@ -100,6 +102,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="max-w-6xl mx-auto px-4 py-3 grid gap-2 text-sm">
         <a href="#servicios" class="py-2">Servicios</a>
         <a href="#equipo" class="py-2">Equipo</a>
+        <a href="#instalaciones" class="py-2">Instalaciones</a>
+        <a href="#eventos" class="py-2">Eventos</a>
         <a href="#faq" class="py-2">Preguntas</a>
         <a href="#contacto" class="py-2">Contacto</a>
         <a href="#contacto" class="mt-2 inline-flex justify-center px-3 py-2 rounded-xl bg-sky-600 text-white hover:bg-sky-700">Orientación gratis</a>
@@ -129,8 +133,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <li class="inline-flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 11c0 3.866-3.582 7-8 7 4.418 0 8-3.134 8-7z"/></svg> Profesionales</li>
           </ul>
         </div>
-        <div class="glass rounded-2xl p-3 shadow-smooth">
-          <img alt="Ilustración de bienestar" class="rounded-xl w-full h-auto" src="./one_img/vista_frontal.png"/>
+        <div class="glass order-first rounded-2xl p-3 shadow-smooth lg:order-none">
+          <video aria-label="Video de presentación del centro Vidas con Propósito" autoplay muted playsinline controls preload="metadata" poster="./one_img/vista_frontal.png" class="block aspect-video w-full rounded-xl bg-slate-900 object-contain">
+            <source src="./videos/presentacion-del-centro.mp4" type="video/mp4"/>
+            <a href="./videos/presentacion-del-centro.mp4">Abrir el video de presentación</a>
+          </video>
         </div>
       </div>
     </div>
@@ -158,6 +165,28 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <h3 class="font-semibold">Acompañamiento integral</h3>
           <p class="mt-2 text-sm text-slate-600">Plan personalizado con seguimiento y metas medibles.</p>
         </article>
+      </div>
+      <div class="mt-8 grid items-center gap-6 rounded-2xl border border-slate-200 p-4 sm:p-6 md:grid-cols-[minmax(0,1fr)_295px]">
+        <div>
+          <h3 class="text-lg font-semibold">Servicios del centro</h3>
+          <ul class="mt-3 grid list-disc gap-x-6 gap-y-2 pl-5 text-sm text-slate-700 sm:grid-cols-2">
+            <li>Terapia familiar por Zoom</li>
+            <li>Chequeos médicos generales</li>
+            <li>Valoraciones nutricionales</li>
+            <li>Exámenes de laboratorio</li>
+            <li>Terapia ocupacional</li>
+            <li>Terapias psicológicas individuales</li>
+            <li>Seguimiento de trabajo social</li>
+            <li>Psiquiatría</li>
+            <li>Terapias psicológicas grupales</li>
+            <li>Terapias vivenciales</li>
+          </ul>
+        </div>
+        <figure class="mx-auto w-full max-w-[295px]">
+          <a href="./one_img/servicios-del-centro.png" aria-label="Ver lámina de servicios a tamaño completo" class="block rounded-xl border border-slate-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-sky-700">
+            <img src="./one_img/servicios-del-centro.png" alt="Mosaico de fotografías de los servicios del centro" width="295" height="413" loading="lazy" decoding="async" class="h-auto w-full rounded-xl"/>
+          </a>
+        </figure>
       </div>
     </div>
   </section>
@@ -251,10 +280,100 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <img class="h-14 w-14 rounded-full object-cover" src="./one_img/erica.png" alt="Presidenta" />
             <div>
               <h3 class="font-semibold">Érica Salinas</h3>
-              <p class="text-xs sm:text-sm text-slate-600">Presidenta de la fundación</p>
+              <p class="text-xs sm:text-sm text-slate-600">Gerente General</p>
             </div>
           </div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Instalaciones -->
+  <section id="instalaciones" aria-labelledby="instalaciones-titulo" class="scroll-mt-40 bg-sky-50/60 py-12 sm:py-14">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 id="instalaciones-titulo" class="text-xl sm:text-2xl md:text-3xl font-bold">Nuestras instalaciones</h2>
+      <div class="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3">
+        <figure class="overflow-hidden rounded-2xl border border-slate-200 bg-white">
+          <a href="./one_img/instalaciones/piscina-y-areas-verdes.png" aria-label="Ver imagen ampliada de piscina y áreas verdes" class="block rounded-t-2xl focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-sky-700">
+            <img src="./one_img/instalaciones/piscina-y-areas-verdes.png" alt="Vistas de la piscina, los jardines y la fuente del centro" width="560" height="418" loading="lazy" decoding="async" class="aspect-[4/3] w-full object-contain"/>
+          </a>
+          <figcaption class="border-t border-slate-100 px-4 py-3 font-semibold text-slate-800">Piscina y áreas verdes</figcaption>
+        </figure>
+        <figure class="overflow-hidden rounded-2xl border border-slate-200 bg-white">
+          <a href="./one_img/instalaciones/recepcion-comedor-y-cocina.png" aria-label="Ver imagen ampliada de recepción, comedor y cocina" class="block rounded-t-2xl focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-sky-700">
+            <img src="./one_img/instalaciones/recepcion-comedor-y-cocina.png" alt="Sala de espera con sillas azules, comedor y cocina del centro" width="530" height="420" loading="lazy" decoding="async" class="aspect-[4/3] w-full object-contain"/>
+          </a>
+          <figcaption class="border-t border-slate-100 px-4 py-3 font-semibold text-slate-800">Recepción, comedor y cocina</figcaption>
+        </figure>
+        <figure class="overflow-hidden rounded-2xl border border-slate-200 bg-white">
+          <a href="./one_img/instalaciones/farmacia-consultorios-y-trabajo-social.png" aria-label="Ver imagen ampliada de farmacia, consultorios y trabajo social" class="block rounded-t-2xl focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-sky-700">
+            <img src="./one_img/instalaciones/farmacia-consultorios-y-trabajo-social.png" alt="Farmacia, consultorios de psicología y psiquiatría, y oficina de trabajo social" width="523" height="416" loading="lazy" decoding="async" class="aspect-[4/3] w-full object-contain"/>
+          </a>
+          <figcaption class="border-t border-slate-100 px-4 py-3 font-semibold text-slate-800">Farmacia, consultorios y trabajo social</figcaption>
+        </figure>
+        <figure class="overflow-hidden rounded-2xl border border-slate-200 bg-white">
+          <a href="./one_img/instalaciones/enfermeria-y-consultorio-medico.png" aria-label="Ver imagen ampliada de enfermería y consultorio médico" class="block rounded-t-2xl focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-sky-700">
+            <img src="./one_img/instalaciones/enfermeria-y-consultorio-medico.png" alt="Sala de enfermería y consultorio médico con camilla y equipo de atención" width="529" height="409" loading="lazy" decoding="async" class="aspect-[4/3] w-full object-contain"/>
+          </a>
+          <figcaption class="border-t border-slate-100 px-4 py-3 font-semibold text-slate-800">Enfermería y consultorio médico</figcaption>
+        </figure>
+        <figure class="overflow-hidden rounded-2xl border border-slate-200 bg-white">
+          <a href="./one_img/instalaciones/deporte-y-terapias.png" aria-label="Ver imagen ampliada de área deportiva y sala de terapias" class="block rounded-t-2xl focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-sky-700">
+            <img src="./one_img/instalaciones/deporte-y-terapias.png" alt="Cancha de uso múltiple y salas de terapia grupal" width="538" height="419" loading="lazy" decoding="async" class="aspect-[4/3] w-full object-contain"/>
+          </a>
+          <figcaption class="border-t border-slate-100 px-4 py-3 font-semibold text-slate-800">Área deportiva y sala de terapias</figcaption>
+        </figure>
+        <figure class="overflow-hidden rounded-2xl border border-slate-200 bg-white">
+          <a href="./one_img/instalaciones/habitaciones-con-bano.png" aria-label="Ver imagen ampliada de habitaciones con baño" class="block rounded-t-2xl focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-sky-700">
+            <img src="./one_img/instalaciones/habitaciones-con-bano.png" alt="Habitaciones con camas individuales y vista del baño" width="537" height="411" loading="lazy" decoding="async" class="aspect-[4/3] w-full object-contain"/>
+          </a>
+          <figcaption class="border-t border-slate-100 px-4 py-3 font-semibold text-slate-800">Habitaciones con baño</figcaption>
+        </figure>
+        <figure class="overflow-hidden rounded-2xl border border-slate-200 bg-white">
+          <a href="./one_img/instalaciones/lavanderia.png" aria-label="Ver imagen ampliada de lavandería" class="block rounded-t-2xl focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-sky-700">
+            <img src="./one_img/instalaciones/lavanderia.png" alt="Lavadoras y secadoras en el área de lavandería" width="375" height="249" loading="lazy" decoding="async" class="aspect-[4/3] w-full object-contain"/>
+          </a>
+          <figcaption class="border-t border-slate-100 px-4 py-3 font-semibold text-slate-800">Lavandería</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Eventos -->
+  <section id="eventos" aria-labelledby="eventos-titulo" class="scroll-mt-40 bg-white py-12 sm:py-14">
+    <div class="max-w-6xl mx-auto px-4">
+      <h2 id="eventos-titulo" class="text-xl sm:text-2xl md:text-3xl font-bold">Eventos</h2>
+      <div class="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3">
+        <figure class="overflow-hidden rounded-2xl border border-slate-200 bg-white">
+          <a href="./one_img/eventos/charlas-y-capacitaciones.png" aria-label="Ver imagen ampliada de charlas y capacitaciones" class="block rounded-t-2xl focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-sky-700">
+            <img src="./one_img/eventos/charlas-y-capacitaciones.png" alt="Participantes en charlas y una capacitación de primeros auxilios" width="281" height="423" loading="lazy" decoding="async" class="aspect-[3/4] w-full object-contain"/>
+          </a>
+          <figcaption class="border-t border-slate-100 px-4 py-3 font-semibold text-slate-800">Charlas y capacitaciones</figcaption>
+        </figure>
+        <figure class="overflow-hidden rounded-2xl border border-slate-200 bg-white">
+          <a href="./one_img/eventos/cocina-y-deportes.png" aria-label="Ver imagen ampliada de cocina y deportes" class="block rounded-t-2xl focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-sky-700">
+            <img src="./one_img/eventos/cocina-y-deportes.png" alt="Preparación de pizzas, actividades de grupo y juegos en la cancha" width="313" height="413" loading="lazy" decoding="async" class="aspect-[3/4] w-full object-contain"/>
+          </a>
+          <figcaption class="border-t border-slate-100 px-4 py-3 font-semibold text-slate-800">Cocina y deportes</figcaption>
+        </figure>
+        <figure class="overflow-hidden rounded-2xl border border-slate-200 bg-white">
+          <a href="./one_img/eventos/talleres-y-actividades-al-aire-libre.png" aria-label="Ver imagen ampliada de talleres y actividades al aire libre" class="block rounded-t-2xl focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-sky-700">
+            <img src="./one_img/eventos/talleres-y-actividades-al-aire-libre.png" alt="Actividades de cocina y trabajo en grupo en espacios al aire libre" width="279" height="425" loading="lazy" decoding="async" class="aspect-[3/4] w-full object-contain"/>
+          </a>
+          <figcaption class="border-t border-slate-100 px-4 py-3 font-semibold text-slate-800">Talleres y actividades al aire libre</figcaption>
+        </figure>
+        <figure class="overflow-hidden rounded-2xl border border-slate-200 bg-white">
+          <a href="./one_img/eventos/actividades-grupales.png" aria-label="Ver imagen ampliada de actividades grupales" class="block rounded-t-2xl focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-sky-700">
+            <img src="./one_img/eventos/actividades-grupales.png" alt="Grupos reunidos en el jardín, en salas del centro y en la piscina" width="299" height="423" loading="lazy" decoding="async" class="aspect-[3/4] w-full object-contain"/>
+          </a>
+          <figcaption class="border-t border-slate-100 px-4 py-3 font-semibold text-slate-800">Actividades grupales</figcaption>
+        </figure>
+        <figure class="overflow-hidden rounded-2xl border border-slate-200 bg-white">
+          <a href="./one_img/eventos/chequeos-de-salud.png" aria-label="Ver imagen ampliada de chequeos de salud" class="block rounded-t-2xl focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-sky-700">
+            <img src="./one_img/eventos/chequeos-de-salud.png" alt="Jornada de chequeos y revisiones del Gobierno Provincial de Pichincha" width="301" height="414" loading="lazy" decoding="async" class="aspect-[3/4] w-full object-contain"/>
+          </a>
+          <figcaption class="border-t border-slate-100 px-4 py-3 font-semibold text-slate-800">Chequeos de salud</figcaption>
+        </figure>
       </div>
     </div>
   </section>
