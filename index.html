@@ -7,7 +7,7 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-
+gtag('set', 'allow_ad_personalization_signals', false);
   gtag('config', 'G-NV3C3RV86K');
 </script>
   <!-- Google Tag Manager -->
@@ -17,6 +17,23 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
 })(window,document,'script','dataLayer','GTM-NX9S9SDN');</script>
 <!-- End Google Tag Manager -->
+ <!-- Event snippet for Contacto conversion page
+In your html page, add the snippet and call gtag_report_conversion when someone clicks on the chosen link or button. -->
+<script>
+function gtag_report_conversion(url) {
+  var callback = function () {
+    if (typeof(url) != 'undefined') {
+      window.location = url;
+    }
+  };
+  gtag('event', 'conversion', {
+      'send_to': 'AW-17561156736/OzAZCIKn5sgdEID557VB',
+      'event_callback': callback
+  });
+  return false;
+}
+</script>
+
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Centro integral de bienestar emocional | Quito</title>
@@ -63,6 +80,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a href="https://wa.me/593994886848?text=Hola%2C%20quisiera%20m%C3%A1s%20informaci%C3%B3n"
        target="_blank"
        id="wa-button"
+       onclick="gtag_report_conversion();"
        class="bg-green-500 hover:bg-green-600 text-white p-4 rounded-full shadow-lg transition transform hover:scale-110"
        aria-label="WhatsApp">
       <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="currentColor" viewBox="0 0 24 24">
